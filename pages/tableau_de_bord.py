@@ -39,7 +39,7 @@ def tableau_de_bord():
         with ui.row().classes('w-full gap-6'):
             for icone, titre in FONCTIONNALITES[espace]:
                 with ui.card().classes('w-60 items-center text-center p-6 gap-3 cursor-pointer hover:shadow-lg') \
-                        .on('click', lambda t=titre: ui.notify(f'{t} : bientôt disponible', type='info')):
+                        .on('click', lambda t=titre: ui.navigate.to('/assistant') if t == 'Assistant IA' else ui.notify(f'{t} : bientôt disponible', type='info')):
                     with ui.element('div').classes('rounded-full p-4').style(f'background: {e["fond"]}'):
                         ui.icon(icone, size='40px').style(f'color: {e["couleur"]}')
                     ui.label(titre).classes('text-lg font-semibold')

@@ -42,5 +42,5 @@ def connexion(espace: str = 'patient'):
 
             with ui.row().classes('w-full justify-center items-center gap-1'):
                 ui.label('Pas encore de compte ?')
-                ui.button('Créer un compte', on_click=lambda: ui.navigate.to('/inscription')) \
+                ui.button('Créer un compte', on_click=lambda: ui.navigate.to({'patient': '/inscription', 'medecin': '/inscription-medecin', 'admin': '/inscription-admin'}[espace]))\
                     .props('flat dense no-caps')

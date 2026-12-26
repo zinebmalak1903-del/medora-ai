@@ -5,6 +5,9 @@ COMPTES = {
 }
 
 PATIENTS = {}   # email -> informations du patient
+MEDECINS = {}   # email -> informations du medecin
+ADMINS = {}     # email -> informations de l'administrateur
+CODE_ADMIN = 'MEDORA-2027'   
 
 ESPACES = {
     'patient': {'titre': 'Patient', 'icone': 'person', 'couleur': '#1565c0', 'fond': '#e3f2fd',
